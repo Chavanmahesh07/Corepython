@@ -25,10 +25,10 @@ staff.update({'fullname':'mahesh'})
 staff.pop('exprience')
 
 #remove last inserted item
-#staff.popitem()
+staff.popitem()
 print(staff)
 
-#del staff
+del staff
 
-#staff.clear
-#print(staff.clear)
+staff.clear
+print(staff.clear)
