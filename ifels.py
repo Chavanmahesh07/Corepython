@@ -26,6 +26,7 @@ def myfunc():
 myfunc()
 
 mylist =['apple','banana','cherry','mango','watermelan',"apple", "banana", "cherry", "orange", "kiwi", "melon", "mango"]
+
 print(mylist)
 print(type(mylist))
 print(mylist[1])
@@ -49,4 +50,10 @@ for x in mylist:
     print(x)
     
 for i in range(len(mylist)):
-    print(mylist[i])    
+    print(mylist[i]) 
+       
+newlist = []
+for  b in mylist:
+    if 'a' in b:
+        newlist.append(b)
+print(newlist)           
